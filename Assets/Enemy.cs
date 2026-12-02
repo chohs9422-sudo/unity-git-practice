@@ -4,6 +4,9 @@ using UnityEngine;
 public class Enemy : MonoBehaviour
 {
     public int maxHp = 3;
+    public GameObject explosionPrefab;
+    public float explosionScale = 1f;
+
     private SpriteRenderer spriteRenderer; 
     private Color originalColor;
     private int currentHp;
@@ -79,6 +82,11 @@ IEnumerator HitFlash()
 
     void Die()
     {
+        if (explosionPrefab != null)
+        {
+            GameObject boom = Instantiate(explosionPrefab, transform.position, Quaternion.identity);
+            boom.transform.localScale = Vector3.one * explosionScale; // 설정한 배율만큼 폭발 크기 변경
+        }
         Destroy(gameObject);
     }
 }

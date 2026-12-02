@@ -263,6 +263,10 @@ PrefabInstance:
       propertyPath: whiteMaterial
       value: 
       objectReference: {fileID: 2100000, guid: bd9e80ce1b6751e469212b15b4c3d664, type: 2}
+    - target: {fileID: 6585324930050545833, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
+      propertyPath: explosionScale
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 8895693121923938610, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
       propertyPath: m_Name
       value: Enemy 3
@@ -328,6 +332,10 @@ PrefabInstance:
       propertyPath: whiteMaterial
       value: 
       objectReference: {fileID: 2100000, guid: bd9e80ce1b6751e469212b15b4c3d664, type: 2}
+    - target: {fileID: 6585324930050545833, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
+      propertyPath: explosionScale
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 8895693121923938610, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
       propertyPath: m_Name
       value: Enemy 2
@@ -422,7 +430,7 @@ Transform:
   m_GameObject: {fileID: 1172369779}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0.1}
+  m_LocalPosition: {x: 0, y: 0, z: 0.2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -461,6 +469,22 @@ MonoBehaviour:
   speed: 5
   BulletPrefab: {fileID: 712527932481640679, guid: 9c868ccaeb12f2f4bb28c5645ffc3e99, type: 3}
   BulletSpeed: 500
+  idleSprites:
+  - {fileID: -2311659948842064771, guid: 6520dda4a70dfbf40a55b7af39ecda4e, type: 3}
+  - {fileID: 7364682651488144517, guid: 6520dda4a70dfbf40a55b7af39ecda4e, type: 3}
+  - {fileID: -6287787046888575383, guid: 6520dda4a70dfbf40a55b7af39ecda4e, type: 3}
+  - {fileID: -1182821291677670348, guid: 6520dda4a70dfbf40a55b7af39ecda4e, type: 3}
+  leftSprites:
+  - {fileID: -4245738604243887485, guid: 6520dda4a70dfbf40a55b7af39ecda4e, type: 3}
+  - {fileID: 2473453845335418800, guid: 6520dda4a70dfbf40a55b7af39ecda4e, type: 3}
+  - {fileID: -5319882733741912588, guid: 6520dda4a70dfbf40a55b7af39ecda4e, type: 3}
+  - {fileID: -5319882733741912588, guid: 6520dda4a70dfbf40a55b7af39ecda4e, type: 3}
+  rightSprites:
+  - {fileID: -4709456396536258026, guid: 6520dda4a70dfbf40a55b7af39ecda4e, type: 3}
+  - {fileID: -4529042392078601758, guid: 6520dda4a70dfbf40a55b7af39ecda4e, type: 3}
+  - {fileID: -7446026091647042388, guid: 6520dda4a70dfbf40a55b7af39ecda4e, type: 3}
+  - {fileID: 5938012242645255967, guid: 6520dda4a70dfbf40a55b7af39ecda4e, type: 3}
+  frameDelay: 0.08
 --- !u!212 &1592470824
 SpriteRenderer:
   serializedVersion: 2
@@ -620,7 +644,7 @@ Transform:
   m_GameObject: {fileID: 1595307929}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -711,7 +735,7 @@ Transform:
   m_GameObject: {fileID: 1904584044}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0.2}
+  m_LocalPosition: {x: 0, y: 0, z: 0.3}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -830,6 +854,10 @@ PrefabInstance:
       propertyPath: whiteMaterial
       value: 
       objectReference: {fileID: 2100000, guid: bd9e80ce1b6751e469212b15b4c3d664, type: 2}
+    - target: {fileID: 6585324930050545833, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
+      propertyPath: explosionScale
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 8895693121923938610, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
       propertyPath: m_Name
       value: Enemy
