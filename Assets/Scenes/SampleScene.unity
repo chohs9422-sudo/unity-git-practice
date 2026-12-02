@@ -259,6 +259,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6585324930050545833, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
+      propertyPath: whiteMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bd9e80ce1b6751e469212b15b4c3d664, type: 2}
     - target: {fileID: 8895693121923938610, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
       propertyPath: m_Name
       value: Enemy 3
@@ -276,6 +280,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 336495617076588981, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
     - target: {fileID: 1074447018471135431, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.05
@@ -316,6 +324,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6585324930050545833, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
+      propertyPath: whiteMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bd9e80ce1b6751e469212b15b4c3d664, type: 2}
     - target: {fileID: 8895693121923938610, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
       propertyPath: m_Name
       value: Enemy 2
@@ -770,6 +782,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 336495617076588981, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
     - target: {fileID: 1074447018471135431, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.02
@@ -810,6 +826,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6585324930050545833, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
+      propertyPath: whiteMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bd9e80ce1b6751e469212b15b4c3d664, type: 2}
     - target: {fileID: 8895693121923938610, guid: e31790a4c38f4c94a9a2473e53c82c62, type: 3}
       propertyPath: m_Name
       value: Enemy
@@ -831,6 +851,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Enemy (boss)
       objectReference: {fileID: 0}
+    - target: {fileID: 1622575659802652791, guid: 10cee4b9871360c4e81824976233bf7a, type: 3}
+      propertyPath: m_Radius
+      value: 1.2847033
+      objectReference: {fileID: 0}
+    - target: {fileID: 1622575659802652791, guid: 10cee4b9871360c4e81824976233bf7a, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.013795751
+      objectReference: {fileID: 0}
+    - target: {fileID: 3433125704159139775, guid: 10cee4b9871360c4e81824976233bf7a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
     - target: {fileID: 4251444387498482591, guid: 10cee4b9871360c4e81824976233bf7a, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.01
@@ -871,6 +903,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5458444855772811369, guid: 10cee4b9871360c4e81824976233bf7a, type: 3}
+      propertyPath: whiteMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bd9e80ce1b6751e469212b15b4c3d664, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
